@@ -13,7 +13,7 @@
   <circle cx="655" cy="110" r="140" fill="rgba(255,255,255,0.10)"/>
   <circle cx="680" cy="360" r="95" fill="rgba(255,255,255,0.07)"/>
   <rect x="48" y="52" width="176" height="36" rx="18" fill="rgba(255,255,255,0.18)"/>
-  <text x="136" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#ffffff">CLOUD & DEVOPS</text>
+  <text x="136" y="75" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5" fill="#ffffff">CLOUD &amp; DEVOPS</text>
   <text x="48" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="800" fill="#ffffff">AWS &amp; Kubernetes</text>
   <rect x="48" y="252" width="120" height="6" rx="3" fill="rgba(255,255,255,0.65)"/>
   <g transform="translate(48, 318)">
